@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <GridLayout
+        android:id="@+id/gridLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:alignmentMode="alignMargins"
+        android:columnCount="3"
+        android:columnOrderPreserved="false"
+        android:padding="16dp"
+        android:rowCount="4"
+        tools:layout_editor_absoluteX="0dp"
+        tools:layout_editor_absoluteY="77dp"
+        tools:ignore="MissingConstraints" >
+
+        <Button
+            android:id="@+id/btn1"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:backgroundTint="#200226"
+            android:clickable="true"
+            android:focusable="true"
+            android:scaleType="centerCrop"
+            android:text="Botón 1"
+            tools:layout_editor_absoluteX="16dp"
+            tools:layout_editor_absoluteY="0dp" />
+
+        <Button
+            android:id="@+id/btn2"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:backgroundTint="#26032E"
+            android:clickable="true"
+            android:focusable="true"
+            android:scaleType="centerCrop"
+            android:text="B0tón 2"
+            tools:layout_editor_absoluteX="157dp"
+            tools:layout_editor_absoluteY="0dp" />
+
+        <Button
+            android:id="@+id/btn3"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:backgroundTint="#2D0637"
+            android:clickable="true"
+            android:focusable="true"
+            android:scaleType="centerCrop"
+            android:text="Botón 3"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="297dp"
+            tools:layout_editor_absoluteY="0dp" />
+
+        <Button
+            android:id="@+id/btn4"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:backgroundTint="#340940"
+            android:clickable="true"
+            android:focusable="true"
+            android:scaleType="centerCrop"
+            android:text="Botón 4"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="16dp"
+            tools:layout_editor_absoluteY="158dp" />
+
+        <Button
+            android:id="@+id/btn5"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:backgroundTint="#370B43"
+            android:clickable="true"
+            android:focusable="true"
+            android:scaleType="centerCrop"
+            android:text="Botón 5"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="156dp"
+            tools:layout_editor_absoluteY="158dp" />
+
+
+        <Button
+            android:id="@+id/btn6"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:backgroundTint="#3D0E4B"
+            android:clickable="true"
+            android:focusable="true"
+            android:scaleType="centerCrop"
+            android:text="Botón 6"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="297dp"
+            tools:layout_editor_absoluteY="158dp" />
+
+        <Button
+            android:id="@+id/btn7"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:backgroundTint="#3D0E4B"
+            android:clickable="true"
+            android:focusable="true"
+            android:scaleType="centerCrop"
+            android:text="Botón 7"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="16dp"
+            tools:layout_editor_absoluteY="316dp" />
+
+        <Button
+            android:id="@+id/btn8"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:backgroundTint="#4E155F"
+            android:clickable="true"
+            android:focusable="true"
+            android:scaleType="centerCrop"
+            android:text="Botón 8"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="157dp"
+            tools:layout_editor_absoluteY="316dp" />
+
+        <Button
+            android:id="@+id/btn9"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:backgroundTint="#5B1D6D"
+            android:clickable="true"
+            android:focusable="true"
+            android:scaleType="centerCrop"
+            android:text="Botón 9"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="297dp"
+            tools:layout_editor_absoluteY="316dp" />
+
+        <Button
+            android:id="@+id/btn10"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:backgroundTint="#6F2983"
+            android:clickable="true"
+            android:focusable="true"
+            android:scaleType="centerCrop"
+            android:text="Botón 10"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="16dp"
+            tools:layout_editor_absoluteY="497dp" />
+
+        <Button
+            android:id="@+id/btn11"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:backgroundTint="#833799"
+            android:clickable="true"
+            android:focusable="true"
+            android:scaleType="centerCrop"
+            android:text="Botón 11"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="146dp"
+            tools:layout_editor_absoluteY="497dp" />
+
+        <Button
+            android:id="@+id/btn12"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="8dp"
+            android:backgroundTint="#9D4EB4"
+            android:clickable="true"
+            android:focusable="true"
+            android:scaleType="centerCrop"
+            android:text="Botón 12"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="287dp"
+            tools:layout_editor_absoluteY="497dp" />
+    </GridLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
